@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>isha — visual communication designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Yellowtail&family=Pinyon+Script&family=Caveat:wght@500;700&family=Archivo:wght@400;500;600;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+ <div class="wrap">
+  <button class="burger mono" id="burger" aria-expanded="false" aria-controls="links">menu</button>
+  <ul class="links mono" id="links">
+   <li><a href="#about">about</a></li><li><a href="#work">work</a></li><li><a href="#set">on set</a></li><li><a href="#frames">frames</a></li><li><a href="#wrap">say hi</a></li>
+  </ul>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="reel">
+  <div class="edge mono"><span>▸ 00A</span><span>ISHA</span><span>VISUAL COMMUNICATION DESIGN</span><span>▸ 01</span></div>
+  <div class="cells">
+   <div class="cell ghost l" aria-hidden="true"></div>
+   <div class="cell main">
+    <span class="fn">▸ 00</span>
+    <h1 class="title"><span class="w">welcome to my</span><span class="pf">Portfolio</span></h1>
+   </div>
+   <div class="cell ghost r" aria-hidden="true"></div>
+  </div>
+  <div class="edge b mono"><span>PORTFOLIO</span><span>YR 02</span><span>▸ 00A</span><span>2026</span></div>
+ </div>
+ <a class="cue" href="#about">scroll to roll the film ↓</a>
+</header>
+
+<section class="roll wrap" id="about">
+ <p class="roll-tag mono">ROLL 01</p>
+ <h2 class="h2 disp">about me</h2>
+ <p class="note hand">the person behind the layouts.</p>
+ <div class="about">
+  <div>
+   <p class="lead">hi, I'm Isha.</p>
+   <p>I'm a second-year Visual Communication Design student at ATLAS SkillTech University. I like making things both by hand and on screen — I'm passionate about design, visuals, filmmaking and photography.</p>
+   <p>My favourite part of any project is the moment a messy idea finally clicks into a clean layout. In 2025 I worked as an assistant director on an ad film, where I mostly handled the stop-motion part.</p>
+   <p>Next on the list: my own camera. Until then, my phone does the shooting.</p>
+  </div>
+ </div>
+ <div class="tl-wrap" id="tl">
+  <ol class="steps">
+   <li><b class="mono">2025</b><span class="hand">started VCD at ATLAS</span></li>
+   <li><b class="mono">2025</b><span class="hand">assistant director on an ad film</span></li>
+   <li><b class="mono">NOW</b><span class="hand">year 2 — type, illustration, posters</span></li>
+   <li><b class="mono">NEXT</b><span class="hand">my own camera</span></li>
+  </ol>
+ </div>
+ <div class="soft">
+  <h3 class="h2 disp" style="font-size:clamp(40px,5vw,64px)">software I use</h3>
+  <div class="dock"><ul class="sw" id="sw"></ul><p class="dock-note hand">the tools I reach for most.</p></div>
+   </div>
+</section>
+
+<section class="roll wrap" id="work">
+ <div class="work-head">
+  <div><p class="roll-tag mono">ROLL 02</p><h2 class="h2 disp">selected work</h2><p class="note hand">a contact sheet of things I've made.</p></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+ </div>
+ <div class="sheet" id="sheet"></div>
+ </section>
+
+<section class="roll wrap" id="set">
+ <p class="roll-tag mono">ROLL 03</p>
+ <h2 class="h2 disp">on set</h2>
+ <p class="note hand">my first time on a real film set.</p>
+ <div class="set">
+  <div class="clap" id="clap">
+   <i class="sticks hi"></i><i class="sticks lo"></i>
+   <dl>
+    <dt>PRODUCTION</dt><dd>ad film</dd>
+    <dt>ROLE</dt><dd>assistant director</dd>
+    <div class="row"><div><dt>MY PART</dt><dd>stop-motion</dd></div><div><dt>YEAR</dt><dd>2025</dd></div></div>
+   </dl>
+  </div>
+  <div>
+   <h3>assistant director, 2025</h3>
+   <p>I worked as an assistant director on an ad film, mostly on the stop-motion part — where every second on screen is built one tiny move at a time.</p>
+   <ul>
+    <li>worked on the stop-motion sequences, frame by frame</li>
+    <li>helped plan shots and keep the set running on schedule</li>
+    <li>saw how one idea turns into something a whole team builds</li>
+   </ul>
+   <a class="btn" href="https://www.instagram.com/reel/DKuMMS9JFhn/" target="_blank" rel="noopener">watch the film on Instagram ↗</a>
+   <p class="lesson hand">stop-motion taught me patience — 24 tiny moves for one second.</p>
+  </div>
+ </div>
+</section>
+
+<section class="roll" id="frames">
+ <div class="wrap">
+  <p class="roll-tag mono">ROLL 04</p>
+  <h2 class="h2 disp">frames I couldn't not click</h2>
+  <p class="note hand">no fancy camera (yet) — everything here is shot on my phone.</p>
+ </div>
+ <div class="frames-band"><div class="strip" id="strip" tabindex="0" aria-label="Photo film strip"></div></div>
+ <div class="wrap strip-ctl">
+  <p class="hand" style="font-size:28px;margin:0">← drag the strip, it rolls sideways</p>
+  <div class="arrows"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div>
+ </div>
+</section>
+
+<section class="end wrap" id="wrap">
+ <div class="end-top mono">ROLL END</div>
+ <h2 class="big"><span class="and">and</span><span class="wr">that's a wrap.</span></h2>
+ <div class="end-grid">
+  <div class="card"><p>thanks for scrolling this far!</p><p>got a project, a shoot, or just want to talk fonts? say hi :)</p><p class="sig">— isha</p></div>
+  <ul class="contact">
+   <li><span class="mono">EMAIL</span><a id="mail" href="mailto:ishapathaka@gmail.com">ishapathaka@gmail.com</a><button class="copy" id="copy">copy</button></li>
+   <li><span class="mono">INSTAGRAM</span><a href="https://www.instagram.com/ishaapathak/" target="_blank" rel="noopener">@ishaapathak ↗</a><span></span></li>
+  </ul>
+ </div>
+</section>
+<footer><div class="wrap mono"><span>© isha 2026 — designed + built by me.</span><a href="#top">rewind ↑</a></div></footer>
+
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-t">
+ <div class="case-in">
+  <button class="x" id="close" aria-label="Close">✕</button>
+  <p class="mono" id="case-k"></p>
+  <h3 class="disp" id="case-t"></h3>
+  <p class="d" id="case-d"></p>
+  <div id="case-c" class="case-c"></div>
+ </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
