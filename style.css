@@ -112,7 +112,8 @@ nav .wrap{display:flex;align-items:center;justify-content:flex-end;height:64px;g
 .ctv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-3deg);background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);border-radius:40px;padding:10px 22px;font:700 14px "Space Mono",monospace;box-shadow:0 3px 0 var(--ink);white-space:nowrap;transition:background .2s}
 .frame:hover .ctv{background:var(--pink);color:#3A3D42}
 .cover img{width:100%;height:100%;object-fit:cover;display:block}
-.frame .cat{display:block;font-size:11px;color:#A3A8B0;margin-top:16px}
+.frame .cat{display:block;font-size:11px;color:#pink;margin-top:16px}
+
 .frame .ttl{display:block;font-weight:700;font-size:21px;margin-top:2px}
 .frame .desc{display:block;font-size:15px;color:#D5D8DD;margin-top:6px;max-width:52ch;line-height:1.5}
 .cw{position:relative;display:block}.grease{position:absolute;left:-12px;top:-14px;width:calc(100% + 24px);height:calc(100% + 28px);pointer-events:none;overflow:visible}
